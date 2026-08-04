@@ -1,0 +1,14 @@
+{
+  "advancements.fish.root.title": "Мастер Спортивного Рыболовства",
+  "advancements.fish.root.description": "Поймайте все виды рыб!",
+  "advancements.fish.crucian.title": "Вы поймали карася!",
+  "advancements.fish.crucian.description": "Положите карася в свой инвентарь. (ID: minecraft:salmon)",
+  "advancements.fish.pufferfish.title": "Опасный пузырь!",
+  "advancements.fish.pufferfish.description": "Вы поймали иглобрюха. (ID: minecraft:pufferfish)",
+  "advancements.fish.cod.title": "Простая добыча!",
+  "advancements.fish.cod.description": "Вы поймали треску. (ID: minecraft:cod)",
+  "advancements.fish.tropical.title": "Экзотические цвета!",
+  "advancements.fish.tropical.description": "Вы поймали тропическую рыбу. (ID: minecraft:tropical_fish)",
+  "advancements.fish.all_fish.title": "Легендарный Рыболов!",
+  "advancements.fish.all_fish.description": "Соберите абсолютно все виды рыб в игре!"
+}
