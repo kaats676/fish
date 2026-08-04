@@ -1,0 +1,14 @@
+{
+  "advancements.fish.root.title": "Master Fisherman",
+  "advancements.fish.root.description": "Catch all types of fish!",
+  "advancements.fish.crucian.title": "You caught a crucian carp!",
+  "advancements.fish.crucian.description": "Put a crucian carp into your inventory. (ID: minecraft:salmon)",
+  "advancements.fish.pufferfish.title": "Danger Bubble!",
+  "advancements.fish.pufferfish.description": "You caught a pufferfish. (ID: minecraft:pufferfish)",
+  "advancements.fish.cod.title": "Simple Catch!",
+  "advancements.fish.cod.description": "You caught a cod. (ID: minecraft:cod)",
+  "advancements.fish.tropical.title": "Exotic Colors!",
+  "advancements.fish.tropical.description": "You caught a tropical fish. (ID: minecraft:tropical_fish)",
+  "advancements.fish.all_fish.title": "The Legendary Angler!",
+  "advancements.fish.all_fish.description": "Catch every single type of fish in existence!"
+}
