@@ -20,12 +20,12 @@ jobs:
         java-version: '21'
         distribution: 'temurin'
 
-    - name: Install Gradle
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y gradle
+    - name: Setup Gradle
+      uses: gradle/actions/setup-gradle@v4
+      with:
+        gradle-version: 8.8
 
-    - name: Build with system Gradle
+    - name: Build with Gradle
       run: gradle build --no-daemon
 
     - name: Upload Mod Artifact
