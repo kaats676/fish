@@ -1,0 +1,31 @@
+{
+  "parent": "fish:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:cooked_salmon"
+    },
+    "title": {
+      "translate": "advancements.fish.all_fish.title"
+    },
+    "description": {
+      "translate": "advancements.fish.all_fish.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_all_fish": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:salmon"] },
+          { "items": ["minecraft:pufferfish"] },
+          { "items": ["minecraft:cod"] },
+          { "items": ["minecraft:tropical_fish"] }
+        ]
+      }
+    }
+  }
+}
